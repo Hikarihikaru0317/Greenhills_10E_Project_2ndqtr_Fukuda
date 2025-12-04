@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <link rel="stylesheet" href="./top_bar.css">
+    <title></title>
+    <style>
+        body {
+            background-color:#6F7C12;
+            
+        }
+
+
+        h1{
+            text-align: center;
+            border-bottom: 10px rb(129, 122, 103)
+        }
+
+        
+        form {
+            border-radius: 10px;
+            background-color: #dcdcc4;
+            padding: 30px;
+        }
+        
+
+        input[type=text], select {
+            width: 100%;
+            padding: 15px;
+            margin: 8px 0;
+            display: inline-block;
+            border: 1px solid #a3cade;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        input[type=button] {
+            width: 100%;
+            background-color: rgb(133, 99, 69);
+            color: white;
+            padding: 20px;
+            margin: 8px 0;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        input[type=button]:hover {
+            background-color: #612712;
+        }
+
+        /* TOP BAR */
+                body{
+            margin: 0;
+        }
+        p {
+        color: rgb(16, 0, 0);
+        text-align: center;
+        } 
+
+        h4{
+        text-align: center;
+        }
+
+        
+        h2{
+        text-align: center;
+        }
+ 
+       #school_name{
+        display: inline;
+       }
+
+
+
+  </style>
+    <link rel="stylesheet" href="../top_bar.css">
+</head>
+<body>
+        <div id="top_bar">
+        <h4 id="school_name">Green Wood</h4>  
+        <div id="second_top_bar">
+            <a href="index.html">Home</a>
+            <a href="page2.html">Grade Calculator</a>
+            <a href="page3.html">Clubs</a>
+        </div>
+    </div>
+
+    <h1>School Club Information</h1>
+    <form action="">
+        <label for="clubs">Select a club:</label>
+        <select id="clubs" name="clubs">
+            <option value="swimming_club">Swimming Club</option>
+            <option value="baseball_club">Baseball Club</option>
+            <option value="computer_club">Computer Club</option>
+        </select>
+
+        <input py-click="displayClubInfo" type="button" value="Show Club Information">
+    </form>
+  
+
+
+
+    <py-script src="main3.py"></py-script>
+</body>
+</body>
+</html>
